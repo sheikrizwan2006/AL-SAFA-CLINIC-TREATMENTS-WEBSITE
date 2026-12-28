@@ -70,10 +70,8 @@ figure{margin:0}figure img{display:block;width:100%;height:auto;aspect-ratio:3/2
 /* Royal look */
 h1,h2,h3,.brand>span{font-family:"Playfair Display",Georgia,"Noto Sans Tamil","Nirmala UI",serif;letter-spacing:0}.brand small{font-family:Figtree,sans-serif;letter-spacing:.2em}
 header{box-shadow:0 1px 0 #c9a46a55}.cat{border-color:#e3d3b4}.card:hover{border-color:var(--gold)}
-.keys{background:linear-gradient(160deg,#2b1d18,#4a3128);padding:64px 0}.keys .head h2{color:#fff}.keys .head p{color:#eadfd6}.keys ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.keys a{display:block;padding:12px 22px;border-radius:40px;border:1px solid #c9a46a;color:#f6ecd5;font-weight:600;font-size:15px;transition:background .2s}.keys a:hover{background:#c9a46a;color:#2b1d18}
 .seo{color:var(--ink)!important}
-@media(max-width:680px){.keys{order:4;padding:44px 0}.keys .head p{display:block}.keys .head h2{color:#fff}.keys .head h2{justify-content:center}.keys .head h2::before,.keys .head h2::after{display:none}.keys ul{flex-direction:column;align-items:stretch}.keys a{text-align:center;padding:13px 16px}.hero h1 .eyebrow{font-size:12px;margin-bottom:10px}#services .head h2{font-size:21px}}
+@media(max-width:680px){.hero h1 .eyebrow{font-size:12px;margin-bottom:10px}#services .head h2{font-size:21px}}
 /* Photos and extra facts added in the Treatment Manager */
 .m-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px 18px;margin-top:34px}.cols>.m-photos{grid-column:1/-1;margin-top:0}.m-photos img{object-fit:contain;background:var(--pale)}.care .m-photos img{background:#fff}
 @media(min-width:681px){.facts dl[data-n="1"]{grid-template-columns:1fr}.facts dl[data-n="2"]{grid-template-columns:1fr 1fr}.facts dl[data-n="4"]{grid-template-columns:repeat(4,1fr)}}
